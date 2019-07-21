@@ -1,11 +1,8 @@
-6:33 AM
-
-
 Although any plan is better than no plan, and a good plan executed now is far better than a perfect plan executed too late, there is an old military proverb that "no plan survives contact with the enemy."  This means that while these requirements have been well thought through and are good, our testing the application out in the real world is certain to mean that we will need to iteratively revise it.  Hence, expect such revisions.  This is very much a work in progress
 
-Requirements
+### Requirements
 
-Overview
+## Overview
 
 This is software intended to track Congressional debate precedence for speakers.  
 
@@ -15,15 +12,14 @@ From the National Speech and Debate Association (NSDA) Unified Manual,
 
 The only exception to this rule is when a speaker has authorship privileges and, therefore, may speak out of order.
 
-Future Requirements
+## Future Requirements
 
 The purpose of noting these future requirements now is to make sure that the architecture doesn't design out the possibility of incorporating these requirements.
 
 	• Drag and drop: HTML 5 supports drag-and-drop capability.  The application may need a future capability to drag and drop names to re-arrange what seats they are in.
 	• Undo.  A future capability should be to offer the "undo" last action.  This means the system will need to remember its state and the prior state before the change.
 
-
-Data
+## Data
 
 	• Table 1: Sessions
 		○ ID - a generated unique ID
@@ -61,7 +57,7 @@ Data
 		○ QuestionNumber - The question number in the session
 		○ OutOfOrder boolean flag - this could be calculated at any time, but seemed easier to mark this as it happens
 
-Main view
+## Main view
 
 The main view will be organized similar to the following
 
@@ -81,7 +77,7 @@ Q:6(18)
 
 All rectangles in the grid should default to a white, but will change colors based upon the state of the application.
 
-Select PO
+## Select PO
  
 When this state is selected, a click on a "seat" will make that competitor "PO".  The PO's seat should be highlighted Yellow for the remainder of the time he/she is PO.
 
@@ -105,7 +101,7 @@ Select Next Speaker (same procedure for select next questioner)
 	• A left click should select the speaker chosen and the values updated in the database
 	• Note in the database if a selection error was made
 
-View Results
+## View Results
 
 Name	PO?	S1	S2	S2	SN	Q1	Q2	Q3	QN
 
@@ -114,7 +110,7 @@ SN and QN represent the highest number of speeches or questions made by any comp
 The value in the fields for S1..N and Q1..N are the speech and question number given
 If a speech or question was made out of order (not including authorship), it should be highlighted in red
 
-Session Management
+## Session Management
 
 	• Upon opening application it should to go the session management screen
 	• The session management option should have the follow submenu options
@@ -139,4 +135,4 @@ Session Management
 		○ Text field to create a name for the new session. Do not allow a name that conflicts with a previous name of a session.
 		○ A seating layout section
 		○ Number of Columns
-Number of Rows
+		○ Number of Rows
