@@ -18,6 +18,7 @@ The purpose of noting these future requirements now is to make sure that the arc
 
 	• Drag and drop: HTML 5 supports drag-and-drop capability.  The application may need a future capability to drag and drop names to re-arrange what seats they are in.
 	• Undo.  A future capability should be to offer the "undo" last action.  This means the system will need to remember its state and the prior state before the change.
+	• ADA considerations (should be done before General Availability (GA) release
 
 ## Data
 
@@ -61,7 +62,7 @@ The purpose of noting these future requirements now is to make sure that the arc
 
 The main view will be organized similar to the following
 
-
+![Congressional debate seating layout](https://github.com/rosswalk/SC-Precedence/blob/master/CongressLayout.jpg)
 
 Above the top row there should be a row of buttons to take an action.  Actions are:
 	• Select PO
