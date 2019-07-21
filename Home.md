@@ -10,4 +10,7 @@ From the National Speech and Debate Association (NSDA) Unified Manual,
 
 The only exception to this rule is when a speaker has authorship privileges and, therefore, may speak out of order.
 
-It will be able to run locally on any PC that has a Java Runtime.
+It will be able to run locally on any computer that has:
+* A local filesystem
+* A browser
+* A Java runtime environnment
